@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&copy;Manikandan</title>
+    <style>
+        div{
+            margin: 10px 0;
+        }
+        textarea{
+            max-width: 300px;
+            min-width: 200px;
+            max-height: 200px;
+            min-height: none;
+        }
+        fieldset{
+            max-width: 400px;
+            min-width: 300px;
+            padding: 20px 20px 5px 20px;
+        }
+        .button{
+            padding: 10px 90px;
+            display: flex;
+            gap: 15px;}
+    </style>
+</head>
+<body>
+    <form action="" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <div>
+                <label for="saluation">Salutation:</label>
+                <select id="saluation" name="saluation" required>
+                    <option value="Mr">Mr</option>
+                    <option value="Ms">Ms</option>
+                    <option value="Mrs">Mrs</option>
+                    <option value="Dr">Dr</option> 
+                </select>    
+            </div>
+            <div>
+                <label for="fname">First name:</label>
+                <input type="text" id="fname" name="fname" required>
+            </div>
+            <div>
+                <label for="lname">Last name:</label>
+                <input type="text" id="lname" name="lname" required>
+            </div>
+            <div>
+                <label for="gender">gender:</label>
+                <input type="radio" id="gender" name="gender" required>
+                <label for="gender">Male</label>
+                <input type="radio" id="gender" name="gender" required>
+                <label for="gender">Female</label>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="DOB">Date of Birth</label>
+                <input type="date" id="DOB" name="DOB" required>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 10px;">
+                <label for="address">address:</label>
+                <textarea id="address" name="address" rows="4" cols="50" required></textarea>
+            </div>
+            <div class="button">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>
